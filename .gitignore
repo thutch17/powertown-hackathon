@@ -1,0 +1,15 @@
+.env
+.DS_Store
+*.pyc
+__pycache__/
+.venv/
+venv/
+.env.local
+.env.*.local
+node_modules/
+# large data (document in README; don't push)
+data/all_building_structures.geojson
+data/boston_approved_building_permits.csv
+data/somerville_permits.csv
+data/cambridge_solar_permits.geojson
+data/statewide_parcel_data/
